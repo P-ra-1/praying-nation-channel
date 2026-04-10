@@ -64,17 +64,17 @@ export default async function ArticlesPage() {
                 className="group bg-white rounded-2xl shadow-lg overflow-hidden hover:-translate-y-2 transition duration-300"
               >
                 {/* Image Placeholder */}
-                <div className="h-56 bg-gray-200 relative overflow-hidden">
-                  {article.image_url ? (
-                    <img
-                      src={article.image_url}
-                      alt={article.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                    />
-                  ) : (
-                    <div className="w-full h-full bg-[#F5F5F5]" />
-                  )}
-                </div>
+                <div className="relative w-full h-56 overflow-hidden">
+  {article.image_url ? (
+    <img
+      src={article.image_url}
+      alt={article.title}
+      className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+    />
+  ) : (
+    <div className="w-full h-full bg-[#F5F5F5]" />
+  )}
+</div>
 
                 {/* Content */}
                 <div className="p-6">

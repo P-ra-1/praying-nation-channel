@@ -28,11 +28,11 @@ export default function HeroSection() {
         <SlideIn direction="down" delay={0.5}>
           <h3 className="text-6xl font-bold mb-6 text-[#D4AF37] relative">
             <span className="relative z-10">
-              Spreading Faith & Hope Through Prayer
+              Spreading Faith, sound and doctrine 
             </span>
 
             <span className="absolute inset-0 text-[#D4AF37] blur-lg opacity-25">
-              Spreading Faith, sound doctrine
+              Spreading Faith,  sound and doctrine
             </span>
           </h3>
         </SlideIn>
